@@ -1,5 +1,29 @@
 # Changelog
 
+## v2.0.0 (2026-12-23)
+- HYPE is now RiverHYPE: a tree of rows with a pane for each, one map, a 3D view, and undo for every change.
+- This update takes HYPE's place on your PC. Your HYPE projects stay where they are, and the start page offers each for import.
+- A HYPE project is imported into a RiverHYPE project with its input sets, Plans and Runs; the HYPE project stays as it is.
+- Not yet in RiverHYPE: panes to build a surface water model, the HTML viewer file, and the view-only copy.
+- Model grid: groundwater runs on uniform squares or on a mesh layout of polygon cells, with seven layouts to choose from.
+- On a mesh layout groundwater runs one-way, steady or over a period, and two-way over a period; a steady two-way Plan runs on squares.
+- Particle tracking runs with MODPATH 7 on squares and with PRT on polygon cells, and names where each particle's path ended.
+- PRT holds particles in water at rest and in cells that touch one other cell, so a tracking on a mesh layout runs through.
+- Transport models, solute and heat, run on squares and on a mesh layout; on polygon cells their maps are not drawn yet.
+- MODFLOW is 6.8.2. Results can differ slightly from 1.6: heads are kept at full precision and MODPATH reads cells as convertible.
+- A Plan's solver Tolerances and Head change tolerance are set in its pane; a two-way run with the land surface on needs Strict.
+- A two-way run with the land surface on has no particle tracking and no transport model yet.
+- The new methods were checked on a small case of the Kissimmee example; full-size qualification runs are still to come.
+- A one-way run on a mesh layout can read a small budget residual at a steady start that is nearly at rest.
+- A Run's results are kept in the project's own folder, so a project carried to another PC still opens its heads and flow paths.
+- A save that cannot be made says so in plain words and changes no file.
+- Example projects open from the start page; Elwha and 20 Texas sites were run again here and open with their results.
+- Kissimmee, Coffey Road and nine Texas sites open without results for now: run their models after one opens.
+- Site Report, Conceptual Model, Cross-Site Comparison, GMS folder, data files and a run manifest are built from a Plan's Run.
+- Observations: wells, water levels through time with a chart, water-table points, photos, and a fit of a Run to them.
+- Nearby wells: public USGS and DBHYDRO wells from a well catalog on the PC, and a USGS well's water levels added with it.
+- No installer: a new PC unpacks one zip and starts HypeDesktop.exe. An installed HYPE updates itself.
+
 ## v1.6.1 (2026-11-06)
 - Two-way coupling runs with the land surface on over a period, low ground trading water with the cell that holds it.
 - With the land surface on, two-way coupling takes a gridded rain on the groundwater outside the surface model's mesh.

@@ -1,42 +1,65 @@
-# HYPE: Hyporheic Exchange Explorer
+# RiverHYPE: Hyporheic Exchange Explorer
 
-HYPE is a Windows desktop application for surface water and groundwater interaction modeling.
-On a model area you draw or import on a map it builds and runs a HEC-RAS 2025 2D surface water
-model and a MODFLOW 6 and MODPATH 7 groundwater model, coupled one way or both ways, and a
-hyporheic-zone delineation, then runs solute and heat transport on the groundwater solution and
-produces the site reports that follow. Everything runs and saves on your own computer.
+RiverHYPE is a Windows desktop application for surface water and groundwater interaction
+modeling. It is what HYPE became at version 2.0.0. On an example site, or on a project made in
+HYPE, it runs a HEC-RAS 2025 2D surface water model and a MODFLOW 6 groundwater model, coupled
+one way or both ways, tracks particles, delineates the hyporheic zone, runs solute and heat
+transport on the groundwater solution, and produces the site reports that follow. Everything
+runs and saves on your own computer.
 
-This repository is the public home of HYPE: the installers and their updates, the example
-projects, the changelog and the issue tracker. Development happens in a separate repository.
+This repository is the public home of RiverHYPE, and of HYPE before it: the downloads and their
+updates, the example projects, the changelog and the issue tracker. Development happens in a
+separate repository.
+
+## What 2.0.0 does not have yet
+
+RiverHYPE has no panes yet to build a surface water model for a new site, no HTML viewer file
+and no view-only copy. A new site's project is still made in HYPE 1.6.1 and then imported:
+RiverHYPE's start page offers each HYPE project for import, and the HYPE project stays as it is.
+
+**If you build surface water models in HYPE, keep HYPE 1.6.1 for now and do not take the
+update it offers.** An installed HYPE 1.6.1 keeps working as it is.
 
 ## Install (Windows)
 
-Download `HypeDesktop-win-Setup.exe` from the
-[latest release](https://github.com/USACE-WRISES/hype-app/releases/latest) and run it.
-Per-user install, no admin rights; requires the Microsoft WebView2 Runtime (ships with Edge on
-Windows 10 and 11). First launch downloads the modeling runtime (about 490 MB, resumable,
-checksum-verified). After that the app keeps itself current and offers each update in a banner.
+There is no installer. Download `HypeDesktop-2.0.0-portable.zip` from the
+[latest release](https://github.com/USACE-WRISES/hype-app/releases/latest), unpack it in a
+folder you can write to, and start `HypeDesktop.exe` in the unpacked folder. Keep the folder
+whole: `Update.exe`, `current\` and the other folders beside them belong to the program. No
+admin rights are needed. It requires the Microsoft WebView2 Runtime, which ships with Edge on
+Windows 10 and 11. The zip holds the modeling runtime, so the first start downloads nothing.
+After that the program keeps itself current and offers each update in a banner.
 
-The same release page carries a portable zip: unzip it anywhere and run `HypeDesktop.exe`,
-keeping `Update.exe`, `current\` and `packages\` beside it. `Update.exe` starts the app and
-applies updates, so the app neither runs nor updates without it.
+## If HYPE is installed
+
+HYPE offers the update itself, in two steps: first **Download and restart** for the new program
+window, then **Install update** for RiverHYPE, which opens when that is done. Your projects and
+your downloaded examples stay where they are, and the start page offers each HYPE project for
+import. The update cannot be taken back from inside the program.
+
+## Setting up HYPE 1.6.1 on a new PC
+
+HYPE 1.6.1 stays on its
+[release page](https://github.com/USACE-WRISES/hype-app/releases/tag/v1.6.1). Since 2.0.0 its
+first start needs one switch, because it looks for its modeling runtime where RiverHYPE's now
+is. Before the first start, set the environment variable `HYPE_MANIFEST_URL` to
+`https://github.com/USACE-WRISES/hype-app/releases/download/desktop-current/latest-desktop-1.6.1.json`.
 
 ## Example projects
 
-The start page (**Projects** in the header) offers worked example sites you can download one at
-a time; they open with their models already run. The list refreshes itself from this
-repository's `examples` release.
+The start page offers worked example sites you can download one at a time. Elwha and 20 Texas
+sites open with their models already run. Kissimmee, Coffey Road and nine Texas sites open
+without results for now: run their models after one opens.
 
 ## What changed
 
-[CHANGELOG.md](CHANGELOG.md), also shown in the app by clicking the version number in the header
-and on the start page.
+[CHANGELOG.md](CHANGELOG.md), also shown in the program by clicking the version number in the
+header and on the start page.
 
 ## Support
 
-Open an issue at <https://github.com/USACE-WRISES/hype-app/issues>. The start page has a
-**Report an issue** link that goes to the same place. Include the version from the header chip
-and, for a modeling problem, the site id or a copy of the project folder.
+Open an issue at <https://github.com/USACE-WRISES/hype-app/issues>. Include the version from
+the header and, for a modeling problem, the site id or a copy of the project folder.
 
 ## How to cite
 
@@ -44,9 +67,9 @@ See [CITATION.cff](CITATION.cff); GitHub shows a "Cite this repository" button b
 
 ## Engines and data
 
-Terrain and streams: USGS 3DEP and 3DHP. Engines: HEC-RAS 2025 (2D surface water), MODFLOW 6 and
-MODPATH 7 (groundwater and particle tracking). Site data: USGS StreamStats, NRCS soils and NLCD
-land cover services.
+Terrain and streams: USGS 3DEP and 3DHP. Engines: HEC-RAS 2025 (2D surface water), MODFLOW 6
+(groundwater, and particle tracking with PRT on polygon cells) and MODPATH 7 (particle tracking
+on squares). Site data: USGS StreamStats, NRCS soils and NLCD land cover services.
 
 ## License
 
