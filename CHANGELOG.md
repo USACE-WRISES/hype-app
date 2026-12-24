@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.1.0 (2026-12-24)
+- A surface water model is now built and changed in RiverHYPE, on the HEC-RAS screens, as their model for HEC-RAS 2025.
+- A new site starts here: bring a terrain in, draw the 2D area and its boundaries, then Start a model here under Groundwater model.
+- An imported model's flow area, cell size, breaklines, refinement regions, roughness and boundaries are on the HEC-RAS screens.
+- Take the changes lays what you changed there into the model; a surface water run and a two-way run take it first.
+- Not taken from the HEC-RAS screens yet: rain and evaporation, a land cover raster, a warm-up, and a terrain file named there.
+- The Run button of the HEC-RAS screens runs their model there; the groundwater model reads the Plan's own surface water run.
+- Example projects: 28 Texas sites and Elwha now open with their results; one Texas site has none, since its surface run stops.
+- Kissimmee and Coffey Road still open without results: run their models after one opens.
+- Not yet in RiverHYPE: the HTML viewer file and the view-only copy.
+
 ## v2.0.0 (2026-12-23)
 - HYPE is now RiverHYPE: a tree of rows with a pane for each, one map, a 3D view, and undo for every change.
 - This update takes HYPE's place on your PC. Your HYPE projects stay where they are, and the start page offers each for import.
