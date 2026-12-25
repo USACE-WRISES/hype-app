@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use RiverHYPE (HYPE) in your work, please cite it as below."
 title: "RiverHYPE: Hyporheic Exchange Explorer"
 type: software
-version: 2.1.0
+version: 2.2.0
 date-released: 2026-12-24
 repository-code: "https://github.com/USACE-WRISES/hype-app"
 abstract: "A Windows desktop application for site-scale surface water and groundwater interaction modeling, named HYPE before version 2.0.0. On an example site, a project made in HYPE or a new site that starts in it, it runs a HEC-RAS 2025 2D surface model and a MODFLOW 6 groundwater model, coupled one way or both ways, tracks particles with MODPATH 7 or PRT, delineates the hyporheic zone, then runs solute and heat transport on the groundwater solution and produces the site reports that follow."

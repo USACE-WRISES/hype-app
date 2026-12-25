@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.2.0 (2026-12-24)
+- A new site's terrain is fetched from USGS 3DEP around the model's 2D area: Base Terrain, the tab USGS 3DEP, Fetch terrain.
+- Draw the 2D area on the HEC-RAS screens first, then fetch the terrain, or bring a raster in on the tab Local raster.
+- New site: a raster brought in after the 2D area is drawn is cut to the area and a margin of 12 percent, 100 m at least.
+- Not fetched yet: the flows and the land cover. A project that has its groundwater model keeps the terrain it has.
+- Not yet in RiverHYPE: the HTML viewer file and the view-only copy.
+
 ## v2.1.0 (2026-12-24)
 - A surface water model is now built and changed in RiverHYPE, on the HEC-RAS screens, as their model for HEC-RAS 2025.
 - A new site starts here: bring a terrain in, draw the 2D area and its boundaries, then Start a model here under Groundwater model.

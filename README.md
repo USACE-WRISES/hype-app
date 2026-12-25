@@ -13,24 +13,25 @@ separate repository.
 
 ## A new site
 
-Since 2.1.0 a surface water model is built and changed in RiverHYPE, on its HEC-RAS screens.
-Bring a terrain raster into a new project, make a model for HEC-RAS 2025 there, draw its 2D
-area and its boundaries, and start the model under **Groundwater model**. An imported HYPE
-project's surface water model is on the same screens: what you change there is taken into the
-model before its next run.
+A surface water model is built and changed in RiverHYPE, on its HEC-RAS screens. In a new
+project, make a model for HEC-RAS 2025 there and draw its 2D area and its boundaries. Since
+2.2.0 the terrain is then fetched around that 2D area from USGS 3DEP (**Base Terrain**, the tab
+USGS 3DEP), or you bring a raster in on the tab Local raster. Start the model under
+**Groundwater model**. An imported HYPE project's surface water model is on the same screens:
+what you change there is taken into the model before its next run.
 
-## What 2.1.0 does not have yet
+## What 2.2.0 does not have yet
 
-RiverHYPE has no HTML viewer file and no view-only copy. For a new site it does not fetch the
-terrain, the flows or the land cover, as HYPE 1.6.1 did: you bring a terrain raster in and type
-the flows.
+RiverHYPE has no HTML viewer file and no view-only copy. For a new site it fetches the terrain
+from USGS 3DEP. It does not fetch the flows or the land cover, as HYPE 1.6.1 did: you type the
+flows and set the roughness on the HEC-RAS screens.
 
 **If you rely on HYPE 1.6.1 for that, keep it for now and do not take the update it offers.**
 An installed HYPE 1.6.1 keeps working as it is.
 
 ## Install (Windows)
 
-There is no installer. Download `HypeDesktop-2.1.0-portable.zip` from the
+There is no installer. Download `HypeDesktop-2.2.0-portable.zip` from the
 [latest release](https://github.com/USACE-WRISES/hype-app/releases/latest), unpack it in a
 folder you can write to, and start `HypeDesktop.exe` in the unpacked folder. Keep the folder
 whole: `Update.exe`, `current\` and the other folders beside them belong to the program. No
@@ -45,9 +46,9 @@ window, then **Install update** for RiverHYPE, which opens when that is done. Yo
 your downloaded examples stay where they are, and the start page offers each HYPE project for
 import. The update cannot be taken back from inside the program.
 
-## If RiverHYPE 2.0.0 is installed
+## If RiverHYPE 2.0.0 or 2.1.0 is installed
 
-It offers 2.1.0 itself, in a banner. Your projects stay as they are. A project that was imported
+It offers 2.2.0 itself, in a banner. Your projects stay as they are. A project that was imported
 in 2.0.0 says under **Groundwater model** how its surface water model is put on the HEC-RAS
 screens.
 
